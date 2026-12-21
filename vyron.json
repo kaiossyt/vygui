@@ -1,0 +1,6 @@
+{
+    "name": "vygui",
+    "version": "0.1.0",
+    "description": "GUI framework for creating desktop applications entirely with VYRON",
+    "entrypoint": "main.vyr"
+}
