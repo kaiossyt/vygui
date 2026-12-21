@@ -1,0 +1,47 @@
+task create(title, width, height) {
+    yield vygui_create(title, width, height)
+}
+
+task text(app, content) {
+    yield vygui_text(app, content)
+}
+
+task button(app, label) {
+    yield vygui_button(app, label)
+}
+
+task input(app, placeholder) {
+    yield vygui_input(app, placeholder)
+}
+
+task checkbox(app, label) {
+    yield vygui_checkbox(app, label)
+}
+
+task slider(app, min, max) {
+    yield vygui_slider(app, min, max)
+}
+
+task set_text(component, content) {
+    yield vygui_set_text(component, content)
+}
+
+task get_text(component) {
+    yield vygui_get_text(component)
+}
+
+task on(component, event, callback) {
+    yield vygui_on(component, event, callback)
+}
+
+task message(title, content) {
+    yield vygui_message(title, content)
+}
+
+task show(app) {
+    yield vygui_show(app)
+}
+
+task close(app) {
+    yield vygui_close(app)
+}
